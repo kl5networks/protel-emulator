@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protel-emulator"
+version = "0.1.0"
+description = "An emulator for Protel payphone boards (4000/8000 DD8822, 7000) and the UPMS1200 modem, run from your own firmware images"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "White Clay Technologies LLC" }]
+requires-python = ">=3.10"
+dependencies = ["py65", "kl5core @ git+https://github.com/kl5networks/kl5core"]
+
+[tool.setuptools]
+packages = ["protel_emulator"]
